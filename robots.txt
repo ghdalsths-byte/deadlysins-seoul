@@ -1,0 +1,38 @@
+# 데들리신스 DEADLY SINS — https://ghdalsths-byte.github.io/deadlysins-seoul/
+# 2026-12-15 작성. AI 검색·검색엔진 크롤러를 막지 않는다.
+
+User-agent: *
+Allow: /
+
+# AI 검색 봇 (명시 허용 — 차단 설정이 없음을 분명히 한다)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://ghdalsths-byte.github.io/deadlysins-seoul/sitemap.xml
