@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ghdalsths-byte.github.io/deadlysins-seoul/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ghdalsths-byte.github.io/deadlysins-seoul/images/deadly-sins-interior-bar.jpg</image:loc>
+      <image:title>데들리신스 바 내부 — 7대 죄악 벽면과 바테이블 (DEADLY SINS bar interior)</image:title>
+      <image:caption>7대 죄악을 그린 벽면과 조명, 바테이블이 놓인 5층 메인 공간</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ghdalsths-byte.github.io/deadlysins-seoul/images/deadly-sins-interior-candle-table.jpg</image:loc>
+      <image:title>데들리신스 촛불 조명 테이블 (DEADLY SINS candlelit table)</image:title>
+      <image:caption>촛불 조명 아래 단체석 테이블</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ghdalsths-byte.github.io/deadlysins-seoul/images/deadly-sins-lotte-tower-night-view.jpg</image:loc>
+      <image:title>바에서 보이는 밤의 롯데월드타워 전경 (Lotte World Tower night view from the bar)</image:title>
+      <image:caption>데들리신스 바에서 보이는 밤의 롯데월드타워</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ghdalsths-byte.github.io/deadlysins-seoul/images/deadly-sins-cocktail-signature-1.jpg</image:loc>
+      <image:title>7대 죄악 벽면 앞의 데들리신스 시그니처 칵테일 (DEADLY SINS signature cocktail)</image:title>
+      <image:caption>7대 죄악 벽면 앞에서 든 시그니처 칵테일 한 잔</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ghdalsths-byte.github.io/deadlysins-seoul/images/deadly-sins-cocktail-signature-2.jpg</image:loc>
+      <image:title>데들리신스 테이블 위 시그니처 칵테일 (DEADLY SINS cocktails on the table)</image:title>
+      <image:caption>어두운 테이블 위 시그니처 칵테일과 작은 조명</image:caption>
+    </image:image>
+  </url>
+</urlset>
